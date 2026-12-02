@@ -4,7 +4,7 @@ export interface Product {
 }
 
 export async function addProduct(product: Product): Promise<Product> {
-  const response = await fetch("http://localhost:8080/api/products", {
+  const response = await fetch("/api/products/add", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(product),
