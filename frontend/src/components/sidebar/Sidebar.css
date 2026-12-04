@@ -38,6 +38,12 @@
   background: #f1f5f9;
 }
 
+.sidebar__options a.active {
+  background: #e2e8f0;
+  color: #1e293b;
+  font-weight: 600;
+}
+
 @media (max-width: 600px) {
   .sidebar {
     flex-basis: 11rem;
